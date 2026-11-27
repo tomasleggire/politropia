@@ -14227,9 +14227,3 @@ text = "Tocá el botón de ataque para golpear a tus enemigos."
 position = Vector2(1060, 704)
 title = "Esquivar"
 text = "Tocá el botón de dash para lanzarte hacia adelante. Mientras dura, nada te daña."
-
-[node name="SignHeal" parent="." unique_id=1363102432 instance=ExtResource("20_tutsign")]
-position = Vector2(1324, 700)
-title = "Curación"
-text = "Golpeá enemigos para llenar la energía. Tocá el botón de curar para recuperar vida."
-show_once = true
