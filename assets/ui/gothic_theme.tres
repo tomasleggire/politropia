@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://cbf3kyyxgmyo2"]
 
-[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/fonts/Cinzel-Bold.ttf" id="1_milje"]
+[ext_resource type="FontFile" uid="uid://d1eb75wlp81up" path="res://assets/fonts/Cinzel-Bold.ttf" id="1_milje"]
 
 [sub_resource type="StyleBoxFlat" id="ButtonDisabled"]
 content_margin_left = 6.0
