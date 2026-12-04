@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://cbf3kyyxgmyo2"]
 
-[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/ui/Cinzel-Bold.ttf" id="1_font"]
+[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/fonts/Cinzel-Bold.ttf" id="1_milje"]
 
 [sub_resource type="StyleBoxFlat" id="ButtonDisabled"]
 content_margin_left = 6.0
@@ -87,7 +87,7 @@ shadow_color = Color(0, 0, 0, 0.55)
 shadow_size = 4
 
 [resource]
-default_font = ExtResource("1_font")
+default_font = ExtResource("1_milje")
 default_font_size = 11
 Button/colors/font_color = Color(0.91, 0.851, 0.659, 1)
 Button/colors/font_disabled_color = Color(0.42, 0.447, 0.502, 1)

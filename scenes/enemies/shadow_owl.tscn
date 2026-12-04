@@ -1,9 +1,9 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/enemies/shadow_owl.gd" id="1_owl"]
+[ext_resource type="Script" uid="uid://0u4tp4i4kxyd" path="res://scripts/enemies/shadow_owl.gd" id="1_owl"]
 [ext_resource type="PackedScene" path="res://scenes/world/contact_damage.tscn" id="2_contact"]
-[ext_resource type="AudioStream" uid="uid://dnbog4v0cct7g" path="res://assets/audio/owl_attack.mp3" id="3_attack_sfx"]
-[ext_resource type="AudioStream" uid="uid://cxhtxh351a5mg" path="res://assets/audio/owl_screech.wav" id="3_gbdac"]
+[ext_resource type="AudioStream" uid="uid://dnbog4v0cct7g" path="res://assets/audio/enemies/owl_attack.mp3" id="3_attack_sfx"]
+[ext_resource type="AudioStream" uid="uid://cxhtxh351a5mg" path="res://assets/audio/enemies/owl_screech.wav" id="3_gbdac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
 size = Vector2(42, 34)

@@ -94,7 +94,7 @@ func _on_dialogue_finished() -> void:
 		$AbilityUnlockPopup.show_ability(
 			"Focus",
 			"Luz aprendió a concentrar su energía para recuperar salud.",
-			load("res://assets/ui/focus_learned.png")
+			load("res://assets/ui/skills/focus/focus-learned.png")
 		)
 
 	call_deferred("_refresh_interaction")

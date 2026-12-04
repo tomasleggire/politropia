@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://vqg3lbxm6pmj" path="res://scripts/world/blind_npc.gd" id="1_epejh"]
 [ext_resource type="Shader" uid="uid://du6sx1ejcwo31" path="res://shaders/blind_npc.gdshader" id="2_1wqur"]
-[ext_resource type="Texture2D" uid="uid://c73i2bhpacxsi" path="res://assets/world/blind_npc.jpg" id="2_epejh"]
+[ext_resource type="Texture2D" uid="uid://c73i2bhpacxsi" path="res://assets/world/npc/blind_npc.jpg" id="2_epejh"]
 [ext_resource type="PackedScene" uid="uid://bq2h3mekduxqo" path="res://scenes/ui/speech_bubble.tscn" id="3_6hsw5"]
 [ext_resource type="PackedScene" uid="uid://dfi8n3n7j5qnj" path="res://scenes/ui/ability_unlock_popup.tscn" id="5_6hsw5"]
 [ext_resource type="PackedScene" path="res://scenes/ui/interaction_prompt.tscn" id="6_gtda4"]

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://t5snr0d4egcd"]
 
 [ext_resource type="Script" uid="uid://jc3g8825gl0s" path="res://scripts/world/book_secondary_mission.gd" id="1_3sass"]
-[ext_resource type="Texture2D" uid="uid://5w3qiqlt48hs" path="res://assets/world/grimorio_completo.png" id="2_4x378"]
+[ext_resource type="Texture2D" uid="uid://5w3qiqlt48hs" path="res://assets/world/book_fragments/grimorio_completo.png" id="2_4x378"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_s7e1j"]
 size = Vector2(33, 33)

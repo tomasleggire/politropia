@@ -1,7 +1,7 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://assets/world/fragmento_libro_3.png" id="1_sprite"]
-[ext_resource type="Script" path="res://scripts/world/floating_book_fragment.gd" id="2_script"]
+[ext_resource type="Texture2D" uid="uid://bone5etihipqp" path="res://assets/world/book_fragments/fragmento_libro_3.png" id="1_sprite"]
+[ext_resource type="Script" uid="uid://weyuumam4enk" path="res://scripts/world/floating_book_fragment.gd" id="2_script"]
 
 [sub_resource type="Gradient" id="GlowGradient"]
 offsets = PackedFloat32Array(0, 0.48, 1)

@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bfqriiplccheq"]
 
-[ext_resource type="Texture2D" uid="uid://s6c5d4gl5sgb" path="res://assets/world/atril_libro.png" id="1_sprite"]
+[ext_resource type="Texture2D" uid="uid://s6c5d4gl5sgb" path="res://assets/world/book_fragments/atril_libro.png" id="1_sprite"]
 [ext_resource type="Script" uid="uid://cqnja4r0crccl" path="res://scripts/world/book_fragment_pedestal.gd" id="3_script"]
 [ext_resource type="PackedScene" path="res://scenes/ui/interaction_prompt.tscn" id="4_prompt"]
 [ext_resource type="Shader" uid="uid://ca4yo47cn71v2" path="res://shaders/light_shaft.gdshader" id="5_light_shader"]
-[ext_resource type="Texture2D" uid="uid://5w3qiqlt48hs" path="res://assets/world/grimorio_completo.png" id="6_complete_book"]
+[ext_resource type="Texture2D" uid="uid://5w3qiqlt48hs" path="res://assets/world/book_fragments/grimorio_completo.png" id="6_complete_book"]
 [ext_resource type="Shader" uid="uid://mvh2pw6jfu4k" path="res://shaders/light_pulse.gdshader" id="7_pulse_shader"]
 
 [sub_resource type="ShaderMaterial" id="EmanatingLightMaterial"]

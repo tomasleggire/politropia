@@ -1,7 +1,7 @@
-[gd_scene load_steps=11 format=3]
+[gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/ui/game_over.gd" id="1_script"]
-[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/ui/Cinzel-Bold.ttf" id="2_font"]
+[ext_resource type="Script" uid="uid://b3a53fiackm40" path="res://scripts/ui/game_over.gd" id="1_script"]
+[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/fonts/Cinzel-Bold.ttf" id="2_font"]
 [ext_resource type="Texture2D" uid="uid://2mfjsf4f5m0l" path="res://assets/ui/end_screens/game_over_background.jpeg" id="3_background"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_option"]

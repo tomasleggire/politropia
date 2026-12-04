@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwwgy7x325x6a" path="res://scripts/enemies/lancet_enemy.gd" id="1_lancet"]
 [ext_resource type="Texture2D" uid="uid://cuxvli7mvrswe" path="res://assets/enemies/lancero_animation_02.png" id="2_lancero"]
-[ext_resource type="AudioStream" uid="uid://cdfj3g36jexvt" path="res://assets/audio/shield_bash.wav" id="3_v8hsu"]
+[ext_resource type="AudioStream" uid="uid://cdfj3g36jexvt" path="res://assets/audio/enemies/shield_bash.wav" id="3_v8hsu"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
 size = Vector2(32, 77)

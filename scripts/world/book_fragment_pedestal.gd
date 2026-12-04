@@ -28,7 +28,7 @@ const ORBIT_DURATION := 1.8
 const TRANSITION_SCENE := preload("res://scenes/ui/level_transition.tscn")
 # TEMPORARY TEST SWITCH: permit a visual deposit without carrying a fragment.
 # Set this to false after testing to restore the normal requirement.
-const TEMPORARY_ALLOW_EMPTY_INTERACTION := true
+const TEMPORARY_ALLOW_EMPTY_INTERACTION := false
 
 @export_group("Fragments")
 ## The level this lectern belongs to is resolved from its active scene.

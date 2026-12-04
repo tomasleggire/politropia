@@ -1,8 +1,8 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene format=3]
 
-[ext_resource type="Script" path="res://scripts/enemies/book_flyer.gd" id="1_book_flyer"]
+[ext_resource type="Script" uid="uid://uf3n4bcygemh" path="res://scripts/enemies/book_flyer.gd" id="1_book_flyer"]
 [ext_resource type="PackedScene" path="res://scenes/world/contact_damage.tscn" id="2_contact"]
-[ext_resource type="AudioStream" uid="uid://clhugw8qanpv" path="res://assets/audio/paper_flight.wav" id="3_8kgqy"]
+[ext_resource type="AudioStream" uid="uid://clhugw8qanpv" path="res://assets/audio/enemies/paper_flight.wav" id="3_8kgqy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
 size = Vector2(38, 30)

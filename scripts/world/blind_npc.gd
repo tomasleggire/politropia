@@ -232,7 +232,7 @@ func _on_dialogue_finished() -> void:
 			$AbilityUnlockPopup.show_ability(
 				"Open Eyes",
 				"Luz aprendió a revelar secretos y descubrir elementos ocultos.",
-				load("res://assets/ui/open_eyes_learned.png")
+				load("res://assets/ui/skills/open_eyes/open_eyes_learned.png")
 			)
 
 		print("Misión aceptada: Buscar libro en sala de curación")
