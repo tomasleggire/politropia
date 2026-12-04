@@ -1,16 +1,110 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene format=3 uid="uid://cf41d2burh58"]
 
 [ext_resource type="PackedScene" path="res://scenes/enemies/bosses/boss_arena.tscn" id="1_arena"]
 [ext_resource type="PackedScene" path="res://scenes/enemies/bosses/blind_beast.tscn" id="2_beast"]
 
-[node name="BlindBeastBossArena" instance=ExtResource("1_arena")]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ak4bx"]
+size = Vector2(400, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1vawk"]
+size = Vector2(24, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ojxq"]
+size = Vector2(24, 200)
+
+[node name="BlindBeastBossArena" unique_id=1253808142 instance=ExtResource("1_arena")]
 arena_rect = Rect2(-468, -480, 936, 480)
-trigger_rect = Rect2(-200, -200, 400, 200)
 left_door = Vector2(-456, 0)
 right_door = Vector2(456, 0)
 boss_name = "El Topo"
 reward_enabled = false
 
-[node name="BlindBeast" parent="." instance=ExtResource("2_beast")]
-position = Vector2(0, 0)
-enemy_id = &"library_blind_beast"
+[node name="Trigger" parent="." index="0"]
+position = Vector2(0, -100)
+
+[node name="CollisionShape2D" parent="Trigger" index="0"]
+shape = SubResource("RectangleShape2D_ak4bx")
+
+[node name="DoorLeft" parent="." index="1"]
+visible = false
+position = Vector2(-456, -300)
+
+[node name="CollisionShape2D" parent="DoorLeft" index="0"]
+shape = SubResource("RectangleShape2D_1vawk")
+
+[node name="Visual" parent="DoorLeft" index="1"]
+polygon = PackedVector2Array(-12, -100, 12, -100, 12, 100, -12, 100)
+
+[node name="DoorRight" parent="." index="2"]
+visible = false
+position = Vector2(456, -300)
+
+[node name="CollisionShape2D" parent="DoorRight" index="0"]
+shape = SubResource("RectangleShape2D_2ojxq")
+
+[node name="Visual" parent="DoorRight" index="1"]
+polygon = PackedVector2Array(-12, -100, 12, -100, 12, 100, -12, 100)
+
+[node name="BlindBeast" parent="." index="4" unique_id=1649209658 instance=ExtResource("2_beast")]
+animation_manifest = "res://assets/enemies/blind_beast/animation_manifest.json"
+noise_memory = 3
+landing_min_air_time = 0.15
+still_speed = 20.0
+still_grace = 0.3
+ripple_time = 1.6
+patience_time = 4.0
+tunnel_speed = 220.0
+arrive_tolerance = 6.0
+dig_in_time = 0.3
+dig_depth = 40.0
+show_mound = true
+think_interval = 0.1
+stuck_tunnel_time = 3.0
+crack_time = 0.5
+column_size = Vector2(56, 90)
+column_active_time = 0.3
+column_rise_time = 0.1
+column_damage = 1
+exposed_hit_time = 0.8
+missed_stun_time = 1.8
+eruption_shake = 3.0
+probe_count = 3
+probe_gap = 0.4
+probe_exposed_time = 1.2
+claw_telegraph_time = 0.45
+claw_active_time = 0.15
+claw_recover_time = 0.5
+claw_reach = 150.0
+claw_zone_size = Vector2(120, 60)
+claw_damage = 1
+ridge_words = null
+ridge_slot_width = 44.0
+ridge_telegraph_time = 0.8
+ridge_step = 0.06
+ridge_spike_height = 64.0
+ridge_spike_hold = 0.4
+ridge_recover_time = 0.6
+ridge_damage = 1
+debris_count = 3
+debris_spread = 110.0
+debris_flight_time = 0.8
+debris_gravity = 1100.0
+debris_radius = 22.0
+debris_damage = 1
+tremor_telegraph_time = 0.7
+pulse_speed = 260.0
+pulse_half_width = 12.0
+chase_count = 3
+chase_crack_time = 0.4
+chase_gap = 0.15
+tremor_confused_time = 1.2
+tremor_shake = 4.0
+chain_interval = 0.45
+chain_crack_time = 0.55
+hyperfocus_stun_time = 1.2
+hyperfocus_cooldown = 8.0
+dim_light_in_final_phase = true
+dim_alpha = 0.28
+weights_phase_one = null
+weights_phase_two = null
+weights_phase_three = null
