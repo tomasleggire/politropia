@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://sr3e3q84tmke"]
 
 [ext_resource type="Texture2D" uid="uid://btfsk5ew6kbv2" path="res://assets/ui/main_menu/umbral_architecture.png" id="architecture"]
-[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/ui/Cinzel-Bold.ttf" id="font"]
+[ext_resource type="FontFile" uid="uid://rcvj3nh8n7hb" path="res://assets/fonts/Cinzel-Bold.ttf" id="font"]
 [ext_resource type="Theme" uid="uid://cbf3kyyxgmyo2" path="res://assets/ui/gothic_theme.tres" id="theme_gothic"]
 [ext_resource type="Texture2D" uid="uid://cpbf6h2xb5b5f" path="res://assets/ui/newLogo.png" id="logo"]
 [ext_resource type="Script" uid="uid://1g13y64lrie6" path="res://scripts/ui/main_menu.gd" id="script"]

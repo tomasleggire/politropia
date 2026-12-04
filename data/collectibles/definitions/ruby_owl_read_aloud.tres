@@ -17,7 +17,5 @@ passive_effect = 1
 passive_value = 1.0
 content = "Los programas de texto a voz convierten las palabras escritas en audio.
 
-Esto permite escuchar un texto mientras se sigue la lectura en pantalla, lo que puede ayudar a reconocer palabras, comprender la información y estudiar con menos esfuerzo.
-
-Para algunas personas con dislexia, escuchar las palabras facilita el acceso a contenidos que les resultan difíciles de leer."
+Esto permite escuchar un texto mientras se sigue la lectura en pantalla, lo que puede ayudar a reconocer palabras, comprender la información y estudiar con menos esfuerzo."
 image = SubResource("AtlasTexture_ruby_owl")
