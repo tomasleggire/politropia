@@ -30,7 +30,7 @@ extends Node2D
 signal fight_started
 signal fight_reset
 signal arena_cleared
-signal reward_spawned(reward: DoubleJumpReward)
+signal reward_spawned(reward: Node2D)
 ## The trigger re-arm routine ended: `armed` is true when the trigger came back
 ## on, false when it gave up (the arena left the tree or the fight state changed).
 ## Never emitted if the arena is freed mid-wait (the routine is simply dropped).
@@ -41,7 +41,6 @@ signal sfx_cue(cue: StringName)
 enum FightState { ARMED, ACTIVE, DEFEATED }
 
 const BAR_SCENE := preload("res://scenes/ui/boss_health_bar.tscn")
-const REWARD_SCENE := preload("res://scenes/world/double_jump_reward.tscn")
 const PLAYER_GROUP := &"player"
 const PROGRESS_PATH := "/root/BossProgress"
 const DOOR_LAYER := 1
@@ -122,6 +121,7 @@ const EDITOR_DOOR_COLOR := Color(1.0, 0.3, 0.3)
 
 @export_group("Reward")
 @export var reward_enabled := true
+@export var reward_scene: PackedScene
 ## Optional Node2D to drop the reward on. Empty: the arena's centre, on the floor
 ## where the boss started.
 @export var reward_marker: NodePath
@@ -131,7 +131,7 @@ var _boss: Enemy
 var _boss_id: StringName = &""
 var _player: Player
 var _bar: BossHealthBar
-var _reward: DoubleJumpReward
+var _reward: Node2D
 var _doors_closed := false
 var _boss_resets := 0
 var _door_tween: Tween
@@ -212,7 +212,7 @@ func get_bar() -> BossHealthBar:
 	return _bar
 
 
-func get_reward() -> DoubleJumpReward:
+func get_reward() -> Node2D:
 	return _reward
 
 
@@ -596,7 +596,7 @@ func _open_arena() -> void:
 func _spawn_reward() -> void:
 	if not reward_enabled:
 		return
-	_reward = REWARD_SCENE.instantiate() as DoubleJumpReward
+	_reward = reward_scene.instantiate() as Node2D
 	add_child(_reward)
 	_reward.global_position = _reward_position()
 	_reward.collected.connect(_on_reward_collected)

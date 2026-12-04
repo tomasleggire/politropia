@@ -40,10 +40,12 @@ enum ID {
 	ZONE_6_TO_LECTERN,
 
 	# --- Puertas Genéricas / Nuevas Zonas ---
-	DOOR_A,
-	DOOR_B,
-	DOOR_C,
-	DOOR_D,
+	ZONE_6_TO_HEALING_2,
+	HEALING_2_TO_ZONE_6,
+	
+	HEALING_2_TO_ZONE_TEACHER,
+	ZONE_TEACHER_TO_HEALING_2,
+	
 	DOOR_E,
 	DOOR_F,
 	## Door of the healing room (the one that leads back to the zone it hangs from).

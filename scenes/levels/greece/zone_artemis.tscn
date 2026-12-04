@@ -19,6 +19,7 @@
 [ext_resource type="Texture2D" uid="uid://dlwrsbh0h61js" path="res://assets/art/greece/Decorations/Potted_plant.png" id="17_sne4t"]
 [ext_resource type="PackedScene" uid="uid://dowigi85o1a" path="res://scenes/player/player.tscn" id="18_2r6ks"]
 [ext_resource type="Script" uid="uid://bjyg8d4fea6jh" path="res://scripts/camera/camara_region.gd" id="19_3d723"]
+[ext_resource type="PackedScene" path="res://scenes/world/double_jump_reward.tscn" id="19_lnenc"]
 [ext_resource type="PackedScene" path="res://scenes/world/zone_ambience.tscn" id="20_yxrox"]
 [ext_resource type="Resource" path="res://data/ambience/greece.tres" id="21_i0o3l"]
 [ext_resource type="PackedScene" path="res://scenes/world/pollen_motes.tscn" id="22_ypi5s"]
@@ -15126,6 +15127,13 @@ tile_set = SubResource("TileSet_wsxys")
 position = Vector2(0, 2)
 tile_set = SubResource("TileSet_7wplu")
 
+[node name="ArtemisBossArena" parent="." unique_id=1556303563 instance=ExtResource("24_j6mga")]
+position = Vector2(481, 358)
+arena_rect = Rect2(-468, -480, 1000, 480)
+trigger_rect = Rect2(0, -200, 200, 200)
+right_door = Vector2(656, 0)
+reward_scene = ExtResource("19_lnenc")
+
 [node name="Player2" parent="." unique_id=1611018514 instance=ExtResource("18_2r6ks")]
 position = Vector2(80, 354)
 
@@ -15192,12 +15200,6 @@ light_color = Color(1, 0.78, 0.45, 1)
 base_energy = 0.9
 radius = 170.0
 flicker_amount = 0.05
-
-[node name="ArtemisBossArena" parent="." unique_id=1556303563 instance=ExtResource("24_j6mga")]
-position = Vector2(481, 358)
-arena_rect = Rect2(-468, -480, 1000, 480)
-trigger_rect = Rect2(0, -200, 200, 200)
-right_door = Vector2(656, 0)
 
 [node name="DemoEndToast" parent="." unique_id=910501107 instance=ExtResource("25_qgkh2")]
 

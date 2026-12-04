@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://ceuqjn8ipsey5"]
 
 [ext_resource type="Texture2D" uid="uid://bjii87kc3w2vh" path="res://assets/art/library/Backgrounds/background5.png" id="1_3fxhg"]
+[ext_resource type="PackedScene" path="res://scenes/world/parallax_backdrop.tscn" id="1_y4ef5"]
 [ext_resource type="Texture2D" uid="uid://c40vc3xmgce3c" path="res://assets/art/library/Walls/walls_library.png" id="1_yyvai"]
 [ext_resource type="Texture2D" uid="uid://cvqcuhqqbuhap" path="res://assets/art/greece/foreground_plants.png" id="2_3fxhg"]
 [ext_resource type="Texture2D" uid="uid://dsln3teo3w40k" path="res://assets/art/greece/Plants/Bush-1.png" id="3_y4ef5"]
@@ -14075,6 +14076,8 @@ size = Vector2(1390, 565)
 
 [node name="LibraryZoneBlind" type="Node2D" unique_id=424136144]
 
+[node name="ParallaxBackdrop" parent="." unique_id=1048162729 instance=ExtResource("1_y4ef5")]
+
 [node name="TilemapLayers" type="Node2D" parent="." unique_id=1573067583]
 position = Vector2(2, 683)
 
@@ -14178,10 +14181,12 @@ flicker_amount = 0.05
 position = Vector2(455, 332)
 arena_rect = Rect2(-434, -340, 975, 400)
 camera_floor_margin = 0.0
+trigger_rect = Rect2(-100, -200, 200, 200)
 left_door = Vector2(-422, 20)
 right_door = Vector2(722, 0)
 boss_path = NodePath("../BlindBeast")
 boss_name = "El Topo"
+reward_enabled = false
 
 [node name="NPC" parent="." unique_id=188900045 instance=ExtResource("12_ggcxf")]
 position = Vector2(-263, 221)

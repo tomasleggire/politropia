@@ -1,16 +1,16 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene format=3 uid="uid://cudmfivr5plu8"]
 
-[ext_resource type="Script" path="res://scripts/ui/map_screen.gd" id="1_screen"]
-[ext_resource type="Script" path="res://scripts/ui/map_view.gd" id="2_view"]
-[ext_resource type="Script" path="res://scripts/ui/map_legend.gd" id="4_legend"]
-[ext_resource type="Theme" path="res://assets/ui/gothic_theme.tres" id="3_theme"]
+[ext_resource type="Script" uid="uid://bjqbjvl0duxoe" path="res://scripts/ui/map_screen.gd" id="1_screen"]
+[ext_resource type="Script" uid="uid://dtdm44kg6sw02" path="res://scripts/ui/map_view.gd" id="2_view"]
+[ext_resource type="Theme" uid="uid://cbf3kyyxgmyo2" path="res://assets/ui/gothic_theme.tres" id="3_theme"]
+[ext_resource type="Script" uid="uid://lk6aeouyokcy" path="res://scripts/ui/map_legend.gd" id="4_legend"]
 
-[node name="MapScreen" type="CanvasLayer"]
+[node name="MapScreen" type="CanvasLayer" unique_id=240816133]
 process_mode = 3
 layer = 115
 script = ExtResource("1_screen")
 
-[node name="Root" type="Control" parent="."]
+[node name="Root" type="Control" parent="." unique_id=112920197]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,7 +19,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("3_theme")
 
-[node name="Dim" type="ColorRect" parent="Root"]
+[node name="Dim" type="ColorRect" parent="Root" unique_id=861239000]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,7 +28,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.012, 0.025, 0.06, 0.97)
 
-[node name="Frame" type="PanelContainer" parent="Root"]
+[node name="Frame" type="PanelContainer" parent="Root" unique_id=113664026]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -40,51 +40,50 @@ offset_bottom = -14.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Box" type="VBoxContainer" parent="Root/Frame"]
+[node name="Box" type="VBoxContainer" parent="Root/Frame" unique_id=71704932]
 layout_mode = 2
 theme_override_constants/separation = 6
 
-[node name="Header" type="HBoxContainer" parent="Root/Frame/Box"]
+[node name="Header" type="HBoxContainer" parent="Root/Frame/Box" unique_id=1865439518]
 layout_mode = 2
 
-[node name="Title" type="Label" parent="Root/Frame/Box/Header"]
+[node name="Title" type="Label" parent="Root/Frame/Box/Header" unique_id=665857994]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.878, 0.725, 0.31, 1)
 theme_override_font_sizes/font_size = 20
 text = "Mapa"
 
-[node name="Fragments" type="Label" parent="Root/Frame/Box/Header"]
+[node name="Fragments" type="Label" parent="Root/Frame/Box/Header" unique_id=568670204]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.91, 0.851, 0.659, 1)
 theme_override_font_sizes/font_size = 13
 text = "Fragmentos 0/4"
 
-[node name="Rule" type="HSeparator" parent="Root/Frame/Box"]
+[node name="Rule" type="HSeparator" parent="Root/Frame/Box" unique_id=1795674033]
 layout_mode = 2
 
-[node name="MapView" type="Control" parent="Root/Frame/Box"]
+[node name="MapView" type="Control" parent="Root/Frame/Box" unique_id=1473095137]
 custom_minimum_size = Vector2(0, 150)
 layout_mode = 2
 size_flags_vertical = 3
 script = ExtResource("2_view")
 
-[node name="Footer" type="HBoxContainer" parent="Root/Frame/Box"]
+[node name="Footer" type="HBoxContainer" parent="Root/Frame/Box" unique_id=1692931477]
 layout_mode = 2
 
-[node name="Hint" type="Label" parent="Root/Frame/Box/Footer"]
+[node name="Hint" type="Label" parent="Root/Frame/Box/Footer" unique_id=779041168]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.91, 0.851, 0.659, 0.8)
 theme_override_font_sizes/font_size = 12
-text = ""
 
-[node name="Legend" type="Control" parent="Root/Frame/Box/Footer"]
+[node name="Legend" type="Control" parent="Root/Frame/Box/Footer" unique_id=2134198611]
 layout_mode = 2
 size_flags_vertical = 4
 script = ExtResource("4_legend")
 
-[node name="Back" type="Button" parent="Root/Frame/Box/Footer"]
+[node name="Back" type="Button" parent="Root/Frame/Box/Footer" unique_id=1877694054]
 custom_minimum_size = Vector2(96, 28)
 layout_mode = 2
 text = "Volver"
